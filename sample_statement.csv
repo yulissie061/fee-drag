@@ -1,0 +1,7 @@
+fund_name,ticker,asset_class,expense_ratio,balance,contribution_split
+American Funds The Growth Fund of America Class R-6,RGAGX,US equity,0.0029,28400,0.50
+Fidelity 500 Index Fund,FXAIX,US equity,0.00015,0,0.00
+American Funds EUPAC Fund Class R-6,RERGX,International equity,0.0047,12600,0.25
+Vanguard Total International Stock Index Fund Admiral Shares,VTIAX,International equity,0.0009,0,0.00
+American Funds The Bond Fund of America Class R-6,RBFGX,US bond,0.0023,9000,0.25
+Vanguard Total Bond Market Index Fund Admiral Shares,VBTLX,US bond,0.0004,0,0.00
